@@ -1,11 +1,13 @@
 <div align="center">
 
+<img src="./assets/profile-banner.svg" alt="Morteza Afshari — Design, Engineering, Digital Products" width="100%" />
+
 # مرتضی افشاری
 ### Morteza Afshari · Afsharim60
 
 **طراحی، مهندسی و ساخت تجربه‌های دیجیتال**
 
-[وب‌سایت شخصی](https://mortezaafshari.ir) · [CityDesign](https://citydesign.ir) · [CityDesign Pay](https://pay.citydesign.ir) · [GitHub](https://github.com/MortezaAfshari)
+[وب‌سایت شخصی](https://mortezaafshari.ir) · [CityDesign](https://citydesign.ir) · [CityDesign Pay](https://pay.citydesign.ir) · [مستندات توسعه‌دهندگان](https://github.com/MortezaAfshari/citydesign-pay-docs)
 
 </div>
 
@@ -15,46 +17,104 @@
 
 من مرتضی افشاری هستم؛ علاقه‌مند به طراحی و پیاده‌سازی راهکارهای دیجیتال، توسعه وب و ساخت محصولات نرم‌افزاری. رویکردم ترکیب طراحی کاربردی، کدنویسی دقیق و حل مسئله است؛ از وب‌سایت و سامانه‌های اختصاصی تا زیرساخت‌ها و ابزارهای موردنیاز کسب‌وکارهای آنلاین.
 
-وب‌سایت شخصی من: **[mortezaafshari.ir](https://mortezaafshari.ir)**
+> «من کارهای زیبا را طراحی و کد می‌کنم و کاری را که می‌کنم دوست دارم.»
+
+وب‌سایت شخصی: **[mortezaafshari.ir](https://mortezaafshari.ir)**
 
 ## حوزه‌های فعالیت
 
-- **طراحی و توسعه وب:** طراحی رابط کاربری و پیاده‌سازی وب‌سایت‌ها و سامانه‌های اختصاصی
-- **مهندسی نرم‌افزار:** تحلیل نیازمندی، طراحی ساختار و توسعه راهکارهای قابل نگهداری
-- **زیرساخت و شبکه:** کار با سرورها، سرویس‌های میزبانی و زیرساخت کسب‌وکارهای آنلاین
-- **یکپارچه‌سازی:** اتصال سرویس‌ها، APIها و توسعه افزونه برای سیستم‌های مدیریت محتوا
-- **تجربه کاربری:** توجه به سادگی، دسترس‌پذیری، واکنش‌گرایی و جزئیات بصری
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## پروژه‌های منتخب
+### ◈ طراحی و توسعه وب
+طراحی رابط کاربری و پیاده‌سازی وب‌سایت‌ها و سامانه‌های اختصاصی
 
-### CityDesign
+### ◈ مهندسی نرم‌افزار
+تحلیل نیازمندی، طراحی ساختار و توسعه راهکارهای قابل نگهداری
+
+### ◈ تجربه کاربری
+توجه به سادگی، دسترس‌پذیری، واکنش‌گرایی و جزئیات بصری
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ زیرساخت و شبکه
+کار با سرورها، سرویس‌های میزبانی و زیرساخت کسب‌وکارهای آنلاین
+
+### ◈ یکپارچه‌سازی و API
+اتصال سرویس‌ها و توسعه افزونه برای سیستم‌های مدیریت محتوا
+
+### ◈ محصولات دیجیتال
+تبدیل نیازهای واقعی کسب‌وکار به ابزارها و سرویس‌های کاربردی
+
+</td>
+</tr>
+</table>
+
+## پروژه‌های منتخب | Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [CityDesign](https://citydesign.ir)
+
 راهکارها و خدمات طراحی وب و زیرساخت دیجیتال.
 
-[مشاهده وب‌سایت](https://citydesign.ir)
+**Web · Digital Solutions**
 
-### CityDesign Pay
-پروژه زیرساخت پرداخت و یکپارچه‌سازی برای کسب‌وکارهای آنلاین. این مخزن پروفایل صرفاً معرفی پروژه است؛ مستندات توسعه‌دهندگان در مخزن جداگانه نگهداری می‌شود.
+</td>
+<td width="50%" valign="top">
 
-[وب‌سایت پرداخت‌یار](https://pay.citydesign.ir) · [مستندات فنی](https://github.com/MortezaAfshari/citydesign-pay-docs)
+### [CityDesign Pay](https://pay.citydesign.ir)
 
-### DLE Snippet Atom
+زیرساخت پرداخت و یکپارچه‌سازی برای کسب‌وکارهای آنلاین.
+
+[مستندات فنی و راهنمای توسعه افزونه‌ها](https://github.com/MortezaAfshari/citydesign-pay-docs)
+
+**Fintech · API · Integrations**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [DLE Snippet Atom](https://github.com/MortezaAfshari/dle-snippet-atom)
+
 مخزن مرتبط با Atom و قطعه‌کدهای DataLife Engine.
 
-[مشاهده مخزن](https://github.com/MortezaAfshari/dle-snippet-atom)
+**Open Source · DLE**
 
-## فناوری‌ها و ابزارها
+</td>
+<td width="50%" valign="top">
 
-ابزارها و فناوری‌ها را متناسب با مسئله و معماری هر پروژه انتخاب می‌کنم؛ از توسعه وب و API تا مدیریت سرور، پایگاه داده، شبکه و اتوماسیون زیرساخت.
+### [GitHub Repositories](https://github.com/MortezaAfshari?tab=repositories)
 
-## در ارتباط باشیم
+مجموعه‌ای از پروژه‌ها، آزمایش‌ها و کارهای توسعه‌ای.
+
+**Projects · Experiments**
+
+</td>
+</tr>
+</table>
+
+## زمینه‌های فنی
+
+Web Development · UI/UX · API Integration · PHP · CMS Extensions · Server Infrastructure · Networking · Automation
+
+*این موارد حوزه‌های کاری و فنی هستند، نه فهرست ادعایی از میزان تسلط یا گواهی تخصصی.*
+
+## ارتباط
 
 برای آشنایی بیشتر با فعالیت‌ها و راه‌های ارتباطی، به وب‌سایت شخصی سر بزنید:
 
-**[mortezaafshari.ir](https://mortezaafshari.ir)**
+<div align="center">
+
+[![Website](https://img.shields.io/badge/Website-mortezaafshari.ir-0e7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mortezaafshari.ir)
+[![GitHub](https://img.shields.io/badge/GitHub-MortezaAfshari-172033?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MortezaAfshari)
 
 ---
-
-<div align="center">
 
 *Design with purpose. Build with precision.*
 
